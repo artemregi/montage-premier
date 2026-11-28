@@ -9,7 +9,7 @@
   cuts/*.jpg           – кадр сразу после каждой смены сцены в полном размере;
   anim_*.jpg           – раскадровки переходов (по --anim);
   facts.md             – измеренное: размер, fps, длина, смены сцен и средняя длина кадра, громкость, цвета, текст речи.
-Разбор и STYLE.md пишет Claude, глядя на листы, – по шаблону styles/_template/STYLE.md."""
+Разбор и STYLE.md пишет Codex, глядя на листы, – по шаблону styles/_template/STYLE.md."""
 import argparse
 import json
 import re
